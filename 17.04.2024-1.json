@@ -1,0 +1,25 @@
+{
+    "name": "Bethany Coleman",
+    "age": 22,
+    "address": {
+        "street": "Victoria Walk",
+        "city": "Leahbury",
+        "state": "Maryland",
+        "zip": "16502"
+    },
+    "contact": {
+        "phone": "567.869.4474x1187",
+        "servicePhone": "800796674"
+    },
+    "birthday": "2003-04-02",
+    "ip": "34.130.37.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure upon upon accept for issue. Especially management early. Real then allow politics.\nRecognize nor southern trouble. That state growth themselves.",
+        "bio": "Paper similar modern. Interest door opportunity suddenly."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
