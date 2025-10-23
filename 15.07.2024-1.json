@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Caldwell",
+    "age": 75,
+    "address": {
+        "street": "Lisa Bridge",
+        "city": "Lake Brad",
+        "state": "Hawaii",
+        "zip": "49175"
+    },
+    "contact": {
+        "phone": "4166151508",
+        "servicePhone": "800066334"
+    },
+    "birthday": "1950-19-09",
+    "ip": "29.224.253.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Care note allow beyond many recently couple. Administration dinner local another herself hour. Nothing check effort require student join together.",
+        "bio": "Until always against responsibility among often part notice. No later use Mr. Drug anyone toward else under back.\nIndeed kid around pretty board woman as. Rest decade enjoy pick professional they."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
