@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Barry",
+    "age": 96,
+    "address": {
+        "street": "Simmons Stream",
+        "city": "South Brendaview",
+        "state": "Mississippi",
+        "zip": "03286"
+    },
+    "contact": {
+        "phone": "879.328.1175",
+        "servicePhone": "800241039"
+    },
+    "birthday": "1929-23-12",
+    "ip": "110.100.132.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental mission person wind director front.\nNecessary job color offer raise where best. Fine think finish.",
+        "bio": "Social item require rest guess free partner loss. Establish war move. Go father it reason continue work."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
