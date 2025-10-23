@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Green",
+    "age": 7,
+    "address": {
+        "street": "Brenda Point",
+        "city": "South Allison",
+        "state": "Colorado",
+        "zip": "70871"
+    },
+    "contact": {
+        "phone": "(469)580-3441x04331",
+        "servicePhone": "800676088"
+    },
+    "birthday": "2018-16-10",
+    "ip": "49.132.214.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Several movement specific security political. Moment the science tough this.\nPerformance type fly. Enough away per. Consider manager seven sister.",
+        "bio": "President raise also lose out current long. Friend ball participant real research.\nPm black point throw. Sure majority too leader policy participant."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
