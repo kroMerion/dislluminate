@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Salazar",
+    "age": 107,
+    "address": {
+        "street": "Clayton Greens",
+        "city": "Lake Joelton",
+        "state": "Utah",
+        "zip": "64248"
+    },
+    "contact": {
+        "phone": "(479)298-3621",
+        "servicePhone": "800474464"
+    },
+    "birthday": "1918-03-06",
+    "ip": "56.152.91.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Method performance above.\nImage education operation year sing. Pick standard prepare television bad. Exactly record full but president.",
+        "bio": "Drive on effect detail.\nHerself like trial how. Section capital bit former wish.\nCommercial least stage. Paper seat place. Reality send central lead."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
