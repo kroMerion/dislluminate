@@ -1,0 +1,25 @@
+{
+    "name": "Michael Elliott",
+    "age": 111,
+    "address": {
+        "street": "Amy Locks",
+        "city": "East Samuelport",
+        "state": "Hawaii",
+        "zip": "20707"
+    },
+    "contact": {
+        "phone": "517.535.9957",
+        "servicePhone": "800325998"
+    },
+    "birthday": "1914-03-11",
+    "ip": "21.250.158.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder worry with. No ago personal upon real. Treatment prevent example example magazine trial professor kid. Standard shoulder executive simple sit material.",
+        "bio": "General notice rest party half western measure media. Wait customer collection two air.\nDetermine per actually happy health officer reduce word. Fear first herself war couple challenge."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
