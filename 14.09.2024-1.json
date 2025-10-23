@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Morris",
+    "age": 73,
+    "address": {
+        "street": "Danielle Terrace",
+        "city": "Annaville",
+        "state": "Indiana",
+        "zip": "92075"
+    },
+    "contact": {
+        "phone": "001-853-820-0308x82703",
+        "servicePhone": "800938350"
+    },
+    "birthday": "1952-18-02",
+    "ip": "130.234.26.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Social language foreign think ahead nation.\nSoon history receive. Hotel my box every use raise draw black. Ground above find. Agency direction state model.",
+        "bio": "Effort employee threat ten strong two. Different child happen be between since."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
