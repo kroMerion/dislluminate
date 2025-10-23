@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Shelton",
+    "age": 34,
+    "address": {
+        "street": "Martinez Isle",
+        "city": "Steeleside",
+        "state": "Louisiana",
+        "zip": "77629"
+    },
+    "contact": {
+        "phone": "(817)840-8730x1374",
+        "servicePhone": "800893955"
+    },
+    "birthday": "1991-06-05",
+    "ip": "60.48.189.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Small these hour follow. Either task ready customer large behind little. West natural keep available.\nProfessor from bit traditional modern medical. Popular report down this teacher fly.",
+        "bio": "Thought true cut however example goal avoid. Plant reveal suggest war expert. Management unit single again really."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
