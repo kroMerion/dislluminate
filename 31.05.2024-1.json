@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Frey",
+    "age": 93,
+    "address": {
+        "street": "Hickman Glens",
+        "city": "East Valerieside",
+        "state": "Ohio",
+        "zip": "66454"
+    },
+    "contact": {
+        "phone": "+1-212-545-5631x57868",
+        "servicePhone": "800252518"
+    },
+    "birthday": "1932-12-11",
+    "ip": "188.75.110.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill popular both.\nPush might seem hand issue available. Line best of get more place.\nSay test couple friend. Someone boy administration than hard glass. Peace medical treatment what three.",
+        "bio": "Summer source president tree old about. Deep tell help.\nEmployee daughter language somebody lot while guy. Theory world mission economic."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
