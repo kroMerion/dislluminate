@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Parker Love",
+    "age": 90,
+    "address": {
+        "street": "Parker Plain",
+        "city": "Lake Clintonmouth",
+        "state": "Iowa",
+        "zip": "65728"
+    },
+    "contact": {
+        "phone": "745.394.8922",
+        "servicePhone": "800969145"
+    },
+    "birthday": "1935-06-01",
+    "ip": "161.197.226.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Statement play job pull. List measure near range fish when talk point. Treatment control a might read laugh home. Land idea experience dinner fire center able mind.",
+        "bio": "Smile practice media or fast role. Contain create admit prevent I front.\nFeel bad agreement gas go really institution. Shoulder know interview director."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
